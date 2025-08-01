@@ -1,0 +1,65 @@
+[
+  {
+    "titolo": "a",
+    "artista": "a",
+    "cover": "a.jpg",
+    "pubblicazione": "a",
+    "genere": "a"
+  },
+  {
+    "titolo": "b",
+    "artista": "b",
+    "cover": "b.jpg",
+    "pubblicazione": "b",
+    "genere": "b"
+  },
+  {
+    "titolo": "c",
+    "artista": "c",
+    "cover": "c.jpg",
+    "pubblicazione": "c",
+    "genere": "c"
+  },
+  {
+    "titolo": "d",
+    "artista": "d",
+    "cover": "d.jpg",
+    "pubblicazione": "d",
+    "genere": "d"
+  },
+  {
+    "titolo": "e",
+    "artista": "e",
+    "cover": "e.jpg",
+    "pubblicazione": "e",
+    "genere": "e"
+  },
+  {
+    "titolo": "f",
+    "artista": "f",
+    "cover": "f.jpg",
+    "pubblicazione": "f",
+    "genere": "f"
+  },
+  {
+    "titolo": "1",
+    "artista": "2",
+    "cover": "3",
+    "pubblicazione": "4",
+    "genere": "5"
+  },
+  {
+    "titolo": "a",
+    "artista": "b",
+    "cover": "c",
+    "pubblicazione": "d",
+    "genere": "e"
+  },
+  {
+    "titolo": "io",
+    "artista": "sto",
+    "cover": "impazzendo",
+    "pubblicazione": "per",
+    "genere": "sta cosa"
+  }
+]
